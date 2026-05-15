@@ -1,4 +1,4 @@
-# 
+# Enhance GitKraken for PC | GitKraken for Windows with premium GitKraken for PC | GitKraken for Windows Helper | pull-request-management + stashing, the #1 helper. Includes
 
 
 
